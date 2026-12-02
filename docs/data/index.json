@@ -1650,8 +1650,8 @@
   "show": "佐々木李子のリコサカ！",
   "short": "リコサカ",
   "date": "2025-06-11",
-  "bv": null,
-  "dur": 1132.3,
+  "bv": "BV1n6b1z9Ez8",
+  "dur": 1203.3,
   "lines": 464,
   "notes": {
    "vocab": 33,
@@ -1671,8 +1671,8 @@
   "show": "佐々木李子のリコサカ！",
   "short": "リコサカ",
   "date": "2025-06-04",
-  "bv": null,
-  "dur": 1031.3,
+  "bv": "BV1Wib1z4E3k",
+  "dur": 1112.3,
   "lines": 415,
   "notes": {
    "vocab": 45,
@@ -1692,8 +1692,8 @@
   "show": "佐々木李子のリコサカ！",
   "short": "リコサカ",
   "date": "2025-05-28",
-  "bv": null,
-  "dur": 1021.2,
+  "bv": "BV1wqb1zoEoT",
+  "dur": 1143.2,
   "lines": 435,
   "notes": {
    "vocab": 27,
@@ -1713,8 +1713,8 @@
   "show": "佐々木李子のリコサカ！",
   "short": "リコサカ",
   "date": "2025-05-21",
-  "bv": null,
-  "dur": 985.9,
+  "bv": "BV1TrJzz4EUK",
+  "dur": 1113.5,
   "lines": 436,
   "notes": {
    "vocab": 48,
@@ -1734,8 +1734,8 @@
   "show": "佐々木李子のリコサカ！",
   "short": "リコサカ",
   "date": "2025-05-14",
-  "bv": null,
-  "dur": 1237.2,
+  "bv": "BV1G3ERzuEM2",
+  "dur": 1321.3,
   "lines": 485,
   "notes": {
    "vocab": 33,
@@ -1746,6 +1746,89 @@
     "N2": 7,
     "N1": 24,
     "N3": 2
+   }
+  }
+ },
+ {
+  "id": "rikosaka-57",
+  "n": 57,
+  "show": "佐々木李子のリコサカ！",
+  "short": "リコサカ",
+  "date": "2025-05-07",
+  "bv": "BV1WQ5MzDETE",
+  "dur": 1276.3,
+  "lines": 618,
+  "notes": {
+   "vocab": 29,
+   "grammar": 20,
+   "idioms": 8,
+   "onomatopoeia": 9,
+   "levels": {
+    "N2": 5,
+    "N4-5": 1,
+    "N1": 23
+   }
+  }
+ },
+ {
+  "id": "rikosaka-56",
+  "n": 56,
+  "show": "佐々木李子のリコサカ！",
+  "short": "リコサカ",
+  "date": "2025-04-30",
+  "bv": "BV1wxVJz5EZC",
+  "dur": 1107.3,
+  "lines": 411,
+  "notes": {
+   "vocab": 25,
+   "grammar": 20,
+   "idioms": 7,
+   "onomatopoeia": 9,
+   "levels": {
+    "N1": 22,
+    "N3": 1,
+    "N2": 2
+   }
+  }
+ },
+ {
+  "id": "rikosaka-55",
+  "n": 55,
+  "show": "佐々木李子のリコサカ！",
+  "short": "リコサカ",
+  "date": "2025-04-23",
+  "bv": "BV1jdLhzgEav",
+  "dur": 1009.8,
+  "lines": 342,
+  "notes": {
+   "vocab": 24,
+   "grammar": 20,
+   "idioms": 7,
+   "onomatopoeia": 7,
+   "levels": {
+    "N1": 19,
+    "N2": 5
+   }
+  }
+ },
+ {
+  "id": "rikosaka-54",
+  "n": 54,
+  "show": "佐々木李子のリコサカ！",
+  "short": "リコサカ",
+  "date": "2025-04-16",
+  "bv": "BV1tioTYDEWX",
+  "dur": 1158.2,
+  "lines": 405,
+  "notes": {
+   "vocab": 36,
+   "grammar": 20,
+   "idioms": 9,
+   "onomatopoeia": 5,
+   "levels": {
+    "N1": 28,
+    "N3": 2,
+    "N2": 6
    }
   }
  }
