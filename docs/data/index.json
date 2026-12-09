@@ -1959,5 +1959,90 @@
     "N4-5": 1
    }
   }
+ },
+ {
+  "id": "rikosaka-44",
+  "n": 44,
+  "show": "佐々木李子のリコサカ！",
+  "short": "リコサカ",
+  "date": "2025-02-05",
+  "bv": "BV1CRAzeJEZm",
+  "dur": 1150.0,
+  "lines": 409,
+  "notes": {
+   "vocab": 30,
+   "grammar": 20,
+   "idioms": 6,
+   "onomatopoeia": 8,
+   "levels": {
+    "N1": 25,
+    "N2": 4,
+    "N3": 1
+   }
+  }
+ },
+ {
+  "id": "rikosaka-43",
+  "n": 43,
+  "show": "佐々木李子のリコサカ！",
+  "short": "リコサカ",
+  "date": "2025-01-29",
+  "bv": "BV1CiA6eHEd9",
+  "dur": 1304.7,
+  "lines": 520,
+  "notes": {
+   "vocab": 41,
+   "grammar": 22,
+   "idioms": 7,
+   "onomatopoeia": 10,
+   "levels": {
+    "N1": 27,
+    "N2": 12,
+    "N3": 2
+   }
+  }
+ },
+ {
+  "id": "rikosaka-42",
+  "n": 42,
+  "show": "佐々木李子のリコサカ！",
+  "short": "リコサカ",
+  "date": "2025-01-22",
+  "bv": "BV1shA6eREvS",
+  "dur": 1059.3,
+  "lines": 346,
+  "notes": {
+   "vocab": 40,
+   "grammar": 22,
+   "idioms": 6,
+   "onomatopoeia": 10,
+   "levels": {
+    "N2": 15,
+    "N3": 4,
+    "N1": 21
+   }
+  }
+ },
+ {
+  "id": "rikosaka-41",
+  "n": 41,
+  "show": "佐々木李子のリコサカ！",
+  "short": "リコサカ",
+  "date": "2025-01-15",
+  "bv": "BV11YA6eWENi",
+  "dur": 1155.8,
+  "lines": 380,
+  "notes": {
+   "vocab": 31,
+   "grammar": 22,
+   "idioms": 8,
+   "onomatopoeia": 10,
+   "levels": {
+    "N2": 11,
+    "N1": 13,
+    "N4-5": 3,
+    "N3": 4
+   }
+  }
  }
 ]
