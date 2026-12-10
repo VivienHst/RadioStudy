@@ -1,5 +1,26 @@
 [
  {
+  "id": "rikosaka-140",
+  "n": 140,
+  "show": "佐々木李子のリコサカ！",
+  "short": "リコサカ",
+  "date": "2026-12-09",
+  "bv": null,
+  "dur": 1153.9,
+  "lines": 401,
+  "notes": {
+   "vocab": 31,
+   "grammar": 22,
+   "idioms": 8,
+   "onomatopoeia": 8,
+   "levels": {
+    "N1": 18,
+    "N2": 10,
+    "N3": 3
+   }
+  }
+ },
+ {
   "id": "rikosaka-139",
   "n": 139,
   "show": "佐々木李子のリコサカ！",
